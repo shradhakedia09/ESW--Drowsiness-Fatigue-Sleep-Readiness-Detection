@@ -705,3 +705,9 @@ no longer maintained.
   sample rate; when validating against WESAD's 32Hz wrist ACC, 15Hz sits
   close to that Nyquist limit (16Hz). Not wrong, just worth knowing this
   validation run isn't testing the filter at its intended sample rate.
+
+# Contributors:
+Pranay Reddy
+Shambhavi Jha
+Atharva Morchale
+Shradha Kedia
