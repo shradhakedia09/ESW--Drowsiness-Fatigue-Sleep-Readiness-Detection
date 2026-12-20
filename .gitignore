@@ -1,0 +1,40 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+
+# Raw datasets (not redistributable; see README "Data layout")
+data/fatigueset/
+fatigueset/
+data/raw/
+data/external/
+CSV_Files/
+Labels.csv
+
+# Data derived from FatigueSet (rebuild with `make dataset` / `make models`)
+data/processed/
+results/recovery_results_sessions.csv
+
+# Data derived from UL-DD (access-restricted; rebuild with `make uldd ULDD=data/uldd`)
+results/uldd_results_intervals.csv
+results/uldd_exploratory_results_sessions.csv
+results/uldd_hrv_results_alignment.csv
+
+# Tool output
+catboost_info/
+_mock_uldd_analysis/
+.streamlit/
+
+# Shared collection development environment
+.venv-collection/
+
+# Own Fitbit collection: personal data (Google Takeout export and labels), team drive only
+Takeout/
+data/fitbit/
+results/plots/fitbit_*
+
+# Zipped exports of personal data
+data/*.zip
+
+# Wi-Fi password for the wristband sketch
+firmware/*/wifi_config.h
